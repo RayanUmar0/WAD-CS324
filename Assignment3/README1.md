@@ -23,7 +23,7 @@ Assignment3/
 
 | Roll No. 04072413023  | Name Huzaifa Aousaf| Role (Leader ) | c:\Users\Global Computers\Desktop\FriendWork\assignment3 completed\WAD-CS324\Assignment3\README1.md | https://huzaifaausaf.github.io/WAD-CS324/ |
 | --- | --- | --- | --- | --- |
-| 04072413023 | Group Member 1 | member|https://wad324cs.vercel.app/| https://github.com/RayanUmar0/WAD-CS324 |
+| 04072413023 | Name Rayan Umar | member|https://wad324cs.vercel.app/| https://github.com/RayanUmar0/WAD-CS324 |
 
 # Contributions
 
